@@ -169,8 +169,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"GFX_card_Luna_B580_flush_ABS_54m31s.gcode\",\"job_id\":\"000125\",\"object_height\":3.4,\"start_time\":1796817198.0790389}",
-        "outlines": "{\"filename\":\"GFX_card_Luna_B580_flush_ABS_54m31s.gcode\",\"objects\":[[[86.6,12.1],[143.4,12.1],[143.4,201.9],[86.6,201.9],[86.6,12.1]]]}"
+        "last_occupied": "{\"filename\":\"GFX_card_Luna_B580_v6_ABS_55m0s.gcode\",\"job_id\":\"000126\",\"object_height\":3.4,\"start_time\":1796902395.1104023}",
+        "outlines": "{\"filename\":\"GFX_card_Luna_B580_v6_ABS_55m0s.gcode\",\"objects\":[[[86.6,12.1],[143.4,12.1],[143.4,201.9],[86.6,201.9],[86.6,12.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -404,20 +404,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 2.1227777777780155
+            "used_h": 2.8577777777781304
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 2.1227777777780155
+            "used_h": 2.8577777777781304
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 2.1227777777780155
+            "used_h": 2.8577777777781304
           }
         },
-        "total_h": 2.1227777777780155
+        "total_h": 2.8577777777781304
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
