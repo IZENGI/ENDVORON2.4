@@ -196,8 +196,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Front_shield_LOWER_ABS_2h28m.gcode\",\"job_id\":\"000129\",\"object_height\":14.0,\"start_time\":1797089654.9579666}",
-        "outlines": "{\"filename\":\"Front_shield_LOWER_ABS_2h28m.gcode\",\"objects\":[[[116.0,19.7],[177.0,19.7],[177.0,151.4],[148.5,194.3],[116.0,194.3],[116.0,19.7]],[[53.0,47.2],[54.3,27.3],[85.5,27.3],[114.0,70.2],[114.0,157.7],[106.6,186.7],[53.0,186.7],[53.0,47.2]]]}"
+        "last_occupied": "{\"filename\":\"Crossbow CNC filament cutter assembly_ABS_22m25s.gcode\",\"job_id\":\"00012A\",\"object_height\":7.8,\"start_time\":1797249049.6437848}",
+        "outlines": "{\"filename\":\"Crossbow CNC filament cutter assembly_ABS_22m25s.gcode\",\"objects\":[[[61.8,112.5],[61.9,112.2],[87.8,88.5],[88.8,88.1],[114.5,80.5],[118.7,80.5],[149.3,107.2],[167.3,124.9],[168.1,126.3],[168.2,127.7],[168.0,128.5],[167.5,129.4],[166.8,130.2],[165.9,130.7],[153.0,133.5],[132.8,133.5],[120.3,130.8],[62.4,115.0],[62.2,114.8],[61.8,112.5]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
