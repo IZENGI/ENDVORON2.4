@@ -366,7 +366,7 @@
             "temperature_sensor cartographer_coil",
             "temperature_sensor cartographer"
           ],
-          "timestamp": "2026-12-10T14:19:52Z"
+          "timestamp": "2026-12-14T11:55:36Z"
         },
         "optional": [
           "controller_fan board_fan"
